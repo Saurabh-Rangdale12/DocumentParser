@@ -1,0 +1,15 @@
+# Web framework
+streamlit
+
+# Database
+sqlalchemy
+
+# AI and Cloud
+google-cloud-aiplatform
+vertexai
+python-dotenv
+google-cloud-vision
+
+# Document Parsing
+PyMuPDF     # Excellent for PDF text extraction
+python-docx # For reading .docx Word files
